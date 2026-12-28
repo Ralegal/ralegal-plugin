@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ralegal": {
+      "type": "http",
+      "url": "https://mcp.ralegal.com.tr/mcp/claude"
+    }
+  }
+}

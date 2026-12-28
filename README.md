@@ -1,0 +1,41 @@
+# RA Legal: Turkish Citizenship by Investment
+
+Agent skills and an MCP server for questions about Turkish citizenship by investment: what it costs beyond the investment, which route fits, which documents each family member needs, how long it takes and what the rules are. Published by [RA Legal](https://ralegal.com.tr), a law firm in Istanbul.
+
+## Install
+
+The skills, in any agent that reads `SKILL.md` files:
+
+```sh
+npx skills add Ralegal/ralegal-plugin
+```
+
+The MCP server alone, in Claude Code:
+
+```sh
+claude mcp add --transport http ralegal https://mcp.ralegal.com.tr/mcp
+```
+
+There is no account and no key. Every tool is read-only.
+
+## Skills
+
+| Skill | Use it for |
+|---|---|
+| [citizenship-costs-and-routes](skills/citizenship-costs-and-routes/SKILL.md) | Costs for a family, choosing a route, what a budget allows, past returns in US dollars |
+| [documents-and-timeline](skills/documents-and-timeline/SKILL.md) | Documents per person, apostille and sworn translation, how long a stage takes |
+| [programme-rules-and-guides](skills/programme-rules-and-guides/SKILL.md) | Family members, source of funds, title deed checks, revocation and appeals, rule changes |
+
+## Files
+
+- `plugin.json` and `mcp.json`: the [Agent Plugins](https://agent-plugins.org/specification) manifest and server entry
+- `.claude-plugin/plugin.json` and `.mcp.json`: the same for Claude Code
+- `AGENTS.md`: instructions for an agent working with this repository
+
+## Limits
+
+The answers are general information about Turkish law, not legal, tax or investment advice. Attorney fees are not calculated. A message sent through an assistant is not privileged and does not make anyone a client. Keep identity and financial documents out of the chat.
+
+Documentation: [MCP server](https://ralegal.com.tr/developers/mcp), [HTTP API](https://ralegal.com.tr/developers), [open data](https://github.com/Ralegal/turkish-cbi-data) (CC BY 4.0). Contact: info@ralegal.com.tr.
+
+The contents of this repository are under the MIT licence.

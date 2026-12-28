@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "ralegal",
+  "displayName": "RA Legal: Turkish Citizenship by Investment",
+  "description": "Turkish citizenship by investment: costs, routes, documents, timelines, rules and published guides, from RA Legal, an Istanbul law firm.",
+  "version": "1.0.0",
+  "author": {
+    "name": "RA Legal",
+    "email": "info@ralegal.com.tr",
+    "url": "https://ralegal.com.tr"
+  },
+  "homepage": "https://ralegal.com.tr/developers/mcp",
+  "repository": "https://github.com/Ralegal/ralegal-plugin",
+  "license": "MIT",
+  "keywords": [
+    "turkish citizenship by investment",
+    "turkish citizenship",
+    "apostille",
+    "mcp",
+    "agent-skills"
+  ],
+  "privacyPolicyUrl": "https://ralegal.com.tr/legal/privacy",
+  "termsOfServiceUrl": "https://ralegal.com.tr/legal/terms"
+}
