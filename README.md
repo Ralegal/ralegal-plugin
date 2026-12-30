@@ -18,6 +18,14 @@ claude mcp add --transport http ralegal https://mcp.ralegal.com.tr/mcp
 
 There is no account and no key. Every tool is read-only.
 
+## Where to install
+
+- ChatGPT: RA Legal: Turkish Citizenship, https://chatgpt.com/plugins/plugin_asdk_app_6af46abc050881919522e7ba628ab240
+- Claude directory: RA Legal: Turkish Citizenship by Investment, https://claude.ai/directory/267d2944-5035-4769-b85b-cbfe183dbca7; RA Legal Intake, https://claude.ai/directory/19fee198-34b8-42d0-b46b-d755fce41d92
+- MCP Registry: `tr.com.ralegal/ralegal` and `tr.com.ralegal/intake`, https://registry.modelcontextprotocol.io/v0/servers?search=tr.com.ralegal
+- Grok Build: `grok plugin install Ralegal/ralegal-grok --trust`; xAI plugin marketplace submission: https://github.com/xai-org/plugin-marketplace/pull/3058
+- npm: `npx -y ralegal-mcp` (coming soon)
+
 ## Skills
 
 | Skill | Use it for |
